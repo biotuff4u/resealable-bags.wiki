@@ -1,0 +1,23 @@
+<p style="text-align: justify;">Choosing the right bags for shopping, food storage and everyday household use can make a noticeable difference to convenience and waste management. Customers looking for plastic shopping bags are now also considering practical alternatives that support more responsible disposal. Biotuff provides compostable options for Australian shoppers who want useful products while making more informed choices about the materials they bring into their homes.</p>
+<p style="text-align: justify;"><strong>Plastic Shopping Bags for Everyday Convenience</strong></p>
+<p style="text-align: justify;"><strong><a title="Plastic shopping bags" href="https://biotuff.com.au/collections/shopping-bags" target="_blank">Plastic shopping bags</a></strong> have traditionally been used for carrying groceries, takeaway items and household purchases. While they can be convenient, shoppers are increasingly looking at alternatives that are designed with different end-of-life considerations.</p>
+<p style="text-align: justify;">When buying bags online, it is worth checking what a product is made from, how it should be disposed of and whether recognised standards support its compostability claims. This helps you choose products based on clear information rather than simply relying on sustainability wording.</p>
+<p style="text-align: justify;"><strong>Non-Disposable Grocery Bags for Smarter Shopping</strong></p>
+<p style="text-align: justify;">The demand for non-disposable grocery bags reflects a broader move towards products that can support more mindful shopping habits. Reusable and compostable options can each have a place, depending on how they are designed and how they are intended to be used.</p>
+<p style="text-align: justify;">For shoppers comparing options, consider these points before placing an order:</p>
+<ol style="text-align: justify;">
+<li>Check the material and intended use of the bag.</li>
+<li>Look for recognised certification where compostability is claimed.</li>
+<li>Follow the disposal instructions supplied with the product.</li>
+</ol>
+<p style="text-align: justify;"><strong>Reusable Freezer Bags for Food Storage</strong></p>
+<p style="text-align: justify;"><strong><a title="Reusable freezer bags" href="https://biotuff.com.au/collections/freezer-bags" target="_blank">Reusable freezer bags</a></strong> can be a practical option for customers who want to organise food in the freezer while reducing the need for constantly replacing single-use storage products. They are particularly useful for portioning ingredients, storing leftovers and keeping commonly used foods organised.</p>
+<p style="text-align: justify;">When choosing food-storage bags, focus on durability, suitable applications and cleaning requirements. A product should match your routine rather than simply looking like a convenient alternative.</p>
+<p style="text-align: justify;"><strong>Certified Compostable Choices from Biotuff</strong></p>
+<p style="text-align: justify;">Biotuff products are certified compostable to strict Australian standards. They meet AS4736 for industrial composting facilities and AS5810 for home composting.</p>
+<p style="text-align: justify;">For customers who want to move away from conventional <strong>plastic shopping bags</strong>, certification can provide useful information about how a product is designed to perform after use. It also helps shoppers make purchasing decisions based on recognised Australian standards.</p>
+<p style="text-align: justify;"><strong>Shop Online with Biotuff</strong></p>
+<p style="text-align: justify;">Biotuff offers compostable solutions for Australian households looking for practical alternatives to conventional plastic products. Whether you are updating your shopping routine or looking for more considered household waste solutions, selecting the right product starts with understanding its material, purpose and certification.</p>
+<p style="text-align: justify;">Retail customers can also receive free shipping on orders over $120. This offer applies only to retail orders and does not apply to wholesale orders.</p>
+<p style="text-align: justify;"><strong>Final Thought</strong></p>
+<p style="text-align: justify;">The right bag depends on how you plan to use it, store it and dispose of it. Comparing plastic shopping bags, reusable freezer bags and <strong><a title="non-disposable grocery bags" href="https://biotuff.com.au/collections/non-woven-bags" target="_blank">non-disposable grocery bags</a></strong> based on function and certification can help you make a more informed purchase. Biotuff gives Australian shoppers another option when certified compostable products fit their everyday needs.</p>
